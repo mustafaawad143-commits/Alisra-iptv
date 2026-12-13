@@ -13,6 +13,11 @@ jobs:
     steps:
       - name: Get source code
         uses: actions/checkout@v4
+        
+      - name: Extract Android project
+        run: |
+          mkdir -p AL_ISRA_PLAYER_V1
+          unzip -o AL_ISRA_PLAYER_V1_VERIFIED.zip -d AL_ISRA_PLAYER_V1
 
       - name: Install Java
         uses: actions/setup-java@v4
